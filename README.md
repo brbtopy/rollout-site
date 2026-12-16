@@ -24,7 +24,9 @@ six files.
 - **Font:** Plus Jakarta Sans, self-hosted in `fonts/` (SIL Open Font License
   1.1, see `fonts/OFL.txt`), so the site loads nothing from other servers.
 - **Photo:** `hero.jpg` is a crop of "DongFeng tow truck, Korle-Klottey" by
-  Matti Blume, Wikimedia Commons, CC BY-SA 4.0 -- credited on the homepage.
+  Matti Blume, Wikimedia Commons, CC BY-SA 4.0, with the two Ghana Police
+  crests on the truck blurred so the site does not look police-linked --
+  credited on the homepage as "cropped and edited".
 
 Contact: **devs.rollout@gmail.com** (support open 24/7). No phone number is
 published on purpose.
