@@ -1,61 +1,127 @@
 <!doctype html>
-<!-- RollOut — public site (landing + legal). Served via GitHub Pages from
-     brbtopy/rollout-site. Contact: devs.rollout@gmail.com -->
+<!-- RollOut -- homepage. Direction A "Daylight", chosen by the owner 2026-12-16. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RollOut — Roadside Towing, On Demand</title>
-<meta name="description" content="RollOut connects people who need a vehicle towed with nearby independent tow operators. Request a tow, watch it arrive, pay cash or MoMo on completion.">
-<link rel="icon" type="image/png" href="./favicon.png">
-<style>
-  :root { --bg:#ffffff; --text:#14151a; --muted:#5b5c66; --accent:#FFDE15; --link:#14151a; --border:#e8eaee; --surface:#f7f8fa; }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg:#0a0a0b; --text:#f6f6f8; --muted:#9a9aa2; --accent:#FFDE15; --link:#FFDE15; --border:#282830; --surface:#161618; }
-  }
-  * { box-sizing: border-box; }
-  body { margin:0; background:var(--bg); color:var(--text);
-    font-family: system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; line-height:1.6; }
-  .wrap { max-width: 680px; margin: 0 auto; padding: 56px 22px 80px; }
-  .brand { display:flex; align-items:center; gap:12px; font-weight:700; font-size:20px; letter-spacing:.01em; }
-  .mark { width:40px; height:40px; display:block; }
-  h1 { font-size: clamp(30px,6vw,44px); margin: 30px 0 10px; letter-spacing:-.02em; line-height:1.1; }
-  .lede { color:var(--muted); font-size:18px; margin:0 0 8px; max-width:36ch; }
-  .how { margin:34px 0 8px; }
-  .how h2 { font-size:14px; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); margin:0 0 10px; }
-  .how p { margin:0 0 12px; }
-  .links { display:grid; gap:10px; margin:34px 0 0; }
-  .links a { display:flex; align-items:center; justify-content:space-between;
-    background:var(--surface); border:1px solid var(--border); border-radius:12px;
-    padding:15px 18px; color:var(--text); text-decoration:none; font-weight:600; }
-  .links a:hover { border-color:var(--link); }
-  .links .arrow { color:var(--link); }
-  footer { margin-top:44px; padding-top:18px; border-top:1px solid var(--border); color:var(--muted); font-size:13px; }
-  footer a { color:var(--link); text-decoration:underline; text-underline-offset:2px; }
-</style>
+<title>RollOut — Tow trucks on demand in Ghana</title>
+<meta name="description" content="Stuck? Get a tow truck to you and watch it arrive. Set your pickup and drop-off, see a firm price, and get matched with a verified tow driver nearby.">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preload" href="fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
   <div class="wrap">
-    <div class="brand"><img class="mark" src="./logo.png" width="40" height="40" alt=""> RollOut</div>
-
-    <h1>Roadside towing, on demand.</h1>
-    <p class="lede">Get a tow truck to you when you need one — and watch it arrive.</p>
-
-    <div class="how">
-      <h2>What RollOut is</h2>
-      <p>RollOut is a marketplace that connects people who need a vehicle towed with nearby independent tow operators. You set your pickup and destination, get matched with a driver, and follow the truck on its way.</p>
-      <p>Tows are paid directly to the driver on completion, in cash or by mobile money (MoMo). RollOut is the technology that makes the match and the communication — the towing itself is provided by the independent operator.</p>
-    </div>
-
-    <nav class="links" aria-label="Site">
-      <a href="./privacy.html">Privacy Policy <span class="arrow">→</span></a>
-      <a href="./terms.html">Terms of Service <span class="arrow">→</span></a>
-      <a href="./account-deletion.html">Delete your account &amp; data <span class="arrow">→</span></a>
-      <a href="mailto:devs.rollout@gmail.com">Contact support <span class="arrow">→</span></a>
+    <a class="brand" href="index.html"><img src="logo.png" alt="" width="36" height="36">RollOut</a>
+    <nav class="site-nav" aria-label="Main">
+      <span class="links">
+        <a href="index.html#how">How it works</a>
+        <a href="drivers.html">For tow drivers</a>
+        <a href="support.html">Support</a>
+      </span>
+      <a class="pill" href="index.html#get">Get the app</a>
     </nav>
-
-    <footer>© <span id="y"></span> RollOut. All rights reserved. · <a href="mailto:devs.rollout@gmail.com">devs.rollout@gmail.com</a></footer>
   </div>
-  <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-text">
+        <p class="eyebrow">Towing in Ghana, on demand</p>
+        <h1>Stuck? Get a tow truck to you — and watch it arrive.</h1>
+        <p class="lede">Set your pickup and drop-off, see a firm price, and get matched with a verified tow driver nearby.</p>
+        <div class="store-row" id="get">
+          <span class="store store-dark">Google Play — coming soon</span>
+          <span class="store store-light">App Store — coming soon</span>
+        </div>
+      </div>
+      <div class="hero-media">
+        <div class="photo-wrap">
+        <img class="hero-photo" src="hero.jpg" width="1280" height="816" alt="A yellow tow truck on a tree-lined road in Accra">
+        <div class="float-card" aria-hidden="true">
+          <span class="icon-tile">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#14151A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>
+          </span>
+          <span><strong>Driver on the way</strong><span class="muted">Follow the truck live on the map</span></span>
+        </div>
+        </div>
+        <p class="photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:DongFeng_tow_truck,_Korle-Klottey_(P1090871).jpg">“DongFeng tow truck, Korle-Klottey”</a> by Matti Blume, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, cropped</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section" id="how">
+    <h2>How it works</h2>
+    <div class="grid">
+      <div class="card">
+        <span class="step-num">1</span>
+        <h3>Set your route</h3>
+        <p>Drop a pin where your vehicle is and choose where it should go.</p>
+      </div>
+      <div class="card">
+        <span class="step-num">2</span>
+        <h3>See the price, then request</h3>
+        <p>You see a firm price up front. The nearest available driver gets your request.</p>
+      </div>
+      <div class="card">
+        <span class="step-num">3</span>
+        <h3>Track it, pay the driver</h3>
+        <p>Watch the truck arrive. Pay the driver that price in cash or MoMo at the drop-off.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section section-tight">
+    <h2>The right truck for the job</h2>
+    <p class="section-intro">Pick a tow type in the app, or choose Other and we’ll match you.</p>
+    <div class="grid">
+      <div class="card type-card"><h3>Flatbed</h3><p>Any car, wheels off the road</p></div>
+      <div class="card type-card"><h3>Wheel-lift</h3><p>Quick, for short hops</p></div>
+      <div class="card type-card"><h3>Heavy-duty</h3><p>Trucks, buses, big vehicles</p></div>
+      <div class="card type-card"><h3>Other</h3><p>Not sure? We’ll match you</p></div>
+    </div>
+  </section>
+
+  <section class="wrap section section-tight section-last" id="drivers">
+    <div class="band">
+      <div class="band-text">
+        <h2>Drive a tow truck? Get jobs near you.</h2>
+        <p>Go online when you’re ready to work. Requests come to you with the route and price, and you’re paid directly by the customer.</p>
+        <a class="btn btn-dark" href="drivers.html">How it works for drivers</a>
+      </div>
+      <ul>
+        <li>Sign up with your licence and truck</li>
+        <li>Our team checks every driver by hand</li>
+        <li>Get paid by the customer at drop-off</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<!--FOOTER-->
+<footer class="site-footer">
+  <div class="wrap top">
+    <div class="about">
+      <a class="brand" href="index.html"><img src="logo.png" alt="" width="32" height="32">RollOut</a>
+      <p>RollOut connects people who need a tow with independent tow operators. It is a service of <strong>RollOut Assist Ltd</strong>.<br>Registered in Ghana · Company no. CS250741126<br>Tema Community 10, Near Kaysens Grande Hotel</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="support.html">Support &amp; contact</a>
+      <a href="drivers.html">For tow drivers</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="account-deletion.html">Delete your account</a>
+    </nav>
+    <div class="reach">
+      <a href="mailto:devs.rollout@gmail.com">devs.rollout@gmail.com</a>
+      <span>Support open 24/7</span>
+    </div>
+  </div>
+  <div class="wrap bottom">© 2026 RollOut Assist Ltd</div>
+</footer>
 </body>
 </html>

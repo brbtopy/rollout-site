@@ -1,21 +1,33 @@
 # rollout-site
 
-Public web pages for the **RollOut** app (a roadside-towing marketplace), served
-via GitHub Pages at **https://brbtopy.github.io/rollout-site/**.
+The public website for **RollOut**, a tow-truck app for Ghana run by RollOut
+Assist Ltd. Served via GitHub Pages at **https://brbtopy.github.io/rollout-site/**.
 
-This repo exists so the app has publicly reachable URLs that the Google Play
-listing and Data safety form require — a Privacy Policy and an account/data
-deletion page that work without installing the app. The app's source lives in a
-separate (private) repository; only these public pages live here.
+It also gives the app the public pages that the Google Play listing and Data
+safety form require: a Privacy Policy and an account/data deletion page that
+work without installing the app. The app's source lives in a separate (private)
+repository; only these public pages live here.
 
-| Page | URL |
+| Page | File |
 | --- | --- |
-| Landing | `/` (`index.html`) |
-| Privacy Policy | `/privacy.html` |
-| Terms of Service | `/terms.html` |
-| Account & data deletion | `/account-deletion.html` |
+| Homepage | `index.html` |
+| For tow drivers | `drivers.html` |
+| Support & company details | `support.html` |
+| Privacy Policy | `privacy.html` |
+| Terms of Service | `terms.html` |
+| Account & data deletion | `account-deletion.html` |
 
-Contact: **devs.rollout@gmail.com**
+Plain HTML with one shared stylesheet (`styles.css`); no build step. Every page
+repeats the same header and footer, so a change to either must be made in all
+six files.
+
+- **Font:** Plus Jakarta Sans, self-hosted in `fonts/` (SIL Open Font License
+  1.1, see `fonts/OFL.txt`), so the site loads nothing from other servers.
+- **Photo:** `hero.jpg` is a crop of "DongFeng tow truck, Korle-Klottey" by
+  Matti Blume, Wikimedia Commons, CC BY-SA 4.0 -- credited on the homepage.
+
+Contact: **devs.rollout@gmail.com** (support open 24/7). No phone number is
+published on purpose.
 
 > The legal pages are working drafts and should be reviewed by counsel for Ghana
 > before they are relied on. Keep them in sync with the in-app Legal screens.

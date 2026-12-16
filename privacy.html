@@ -7,33 +7,29 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RollOut — Privacy Policy</title>
-<link rel="icon" type="image/png" href="./favicon.png">
-<style>
-  :root { --bg:#ffffff; --text:#14151a; --muted:#5b5c66; --accent:#FFDE15; --link:#14151a; --border:#e8eaee; --surface:#f7f8fa; }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg:#0a0a0b; --text:#f6f6f8; --muted:#9a9aa2; --accent:#FFDE15; --link:#FFDE15; --border:#282830; --surface:#161618; }
-  }
-  * { box-sizing: border-box; }
-  body { margin:0; background:var(--bg); color:var(--text);
-    font-family: system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; line-height:1.6; }
-  .wrap { max-width: 720px; margin: 0 auto; padding: 48px 22px 80px; }
-  .brand { display:flex; align-items:center; gap:10px; font-weight:700; letter-spacing:.02em; }
-  .mark { width:28px; height:28px; display:block; }
-  h1 { font-size: clamp(28px,5vw,38px); margin: 22px 0 6px; letter-spacing:-.02em; }
-  .eff { color:var(--muted); font-size:14px; margin:0 0 22px; }
-  .note { background:var(--surface); border:1px solid var(--border); border-left:3px solid var(--accent);
-    border-radius:10px; padding:12px 16px; color:var(--muted); font-size:14px; margin:0 0 28px; }
-  h2 { font-size:19px; margin:30px 0 8px; letter-spacing:-.01em; }
-  p, li { color:var(--text); }
-  .muted { color:var(--muted); }
-  ul { padding-left:20px; } li { margin:5px 0; }
-  a { color:var(--link); text-decoration:underline; text-underline-offset:2px; }
-  footer { margin-top:40px; padding-top:18px; border-top:1px solid var(--border); color:var(--muted); font-size:13px; }
-</style>
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preload" href="fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
   <div class="wrap">
-    <div class="brand"><img class="mark" src="./logo.png" width="28" height="28" alt=""> RollOut</div>
+    <a class="brand" href="index.html"><img src="logo.png" alt="" width="36" height="36">RollOut</a>
+    <nav class="site-nav" aria-label="Main">
+      <span class="links">
+        <a href="index.html#how">How it works</a>
+        <a href="drivers.html">For tow drivers</a>
+        <a href="support.html">Support</a>
+      </span>
+      <a class="pill" href="index.html#get">Get the app</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="legal">
+  <article class="legal-doc">
     <h1>Privacy Policy</h1>
     <p class="eff">Effective 10 September 2026</p>
 
@@ -44,11 +40,11 @@
 
     <h2>Information we collect</h2>
     <ul>
-      <li><strong>Account information:</strong> your name, email, phone number, role (rider or driver), and an optional profile photo.</li>
-      <li><strong>Location information:</strong> your device location to set pickups, match you with nearby drivers, and show the truck en route. When a driver goes online, we also collect their location in the background so they keep receiving nearby jobs while the app is closed or the screen is off.</li>
-      <li><strong>Trip information:</strong> pickup and drop-off addresses, vehicle/truck type, status, and timestamps.</li>
-      <li><strong>Driver information:</strong> for drivers, vehicle details, photos of your driver's licence (front and back), its number and expiry, and a photo of your truck — which our team reviews by hand to approve you.</li>
-      <li><strong>Device and usage information:</strong> basic app, device, and diagnostic data, including a push notification token and in-app activity such as screen views and key actions (see &ldquo;Analytics and diagnostics&rdquo; below), to keep the Service working, send trip updates, improve reliability, and stay secure.</li>
+    <li><strong>Account information:</strong> your name, email, phone number, role (rider or driver), and an optional profile photo.</li>
+    <li><strong>Location information:</strong> your device location to set pickups, match you with nearby drivers, and show the truck en route. When a driver goes online, we also collect their location in the background so they keep receiving nearby jobs while the app is closed or the screen is off.</li>
+    <li><strong>Trip information:</strong> pickup and drop-off addresses, vehicle/truck type, status, and timestamps.</li>
+    <li><strong>Driver information:</strong> for drivers, vehicle details, photos of your driver's licence (front and back), its number and expiry, and a photo of your truck — which our team reviews by hand to approve you.</li>
+    <li><strong>Device and usage information:</strong> basic app, device, and diagnostic data, including a push notification token and in-app activity such as screen views and key actions (see &ldquo;Analytics and diagnostics&rdquo; below), to keep the Service working, send trip updates, improve reliability, and stay secure.</li>
     </ul>
 
     <h2>How we use your location</h2>
@@ -61,9 +57,9 @@
 
     <h2>How information is shared</h2>
     <ul>
-      <li><strong>With your driver or rider:</strong> the details needed to complete the tow. A rider sees their driver's name, photo, and phone number (so they can call them) and the truck's live location on the way; a driver sees the pickup and drop-off to reach you.</li>
-      <li><strong>With service providers</strong> who run the platform on our behalf — for example hosting and database (Supabase), maps and routing (Mapbox), push notification delivery (Expo and Google's Firebase Cloud Messaging), crash, error and performance monitoring (Sentry), and product analytics (PostHog). They may process data only to provide their service to us. We review driver documents ourselves rather than sending them to an outside identity-verification service.</li>
-      <li><strong>For legal reasons:</strong> where required by law or to protect rights, safety, and the integrity of the Service.</li>
+    <li><strong>With your driver or rider:</strong> the details needed to complete the tow. A rider sees their driver's name, photo, and phone number (so they can call them) and the truck's live location on the way; a driver sees the pickup and drop-off to reach you.</li>
+    <li><strong>With service providers</strong> who run the platform on our behalf — for example hosting and database (Supabase), maps and routing (Mapbox), push notification delivery (Expo and Google's Firebase Cloud Messaging), crash, error and performance monitoring (Sentry), and product analytics (PostHog). They may process data only to provide their service to us. We review driver documents ourselves rather than sending them to an outside identity-verification service.</li>
+    <li><strong>For legal reasons:</strong> where required by law or to protect rights, safety, and the integrity of the Service.</li>
     </ul>
 
     <h2>Analytics and diagnostics</h2>
@@ -89,9 +85,28 @@
     <h2>Changes and contact</h2>
     <p>We may update this policy as the Service evolves. Material changes will be reflected here with a new effective date.</p>
     <p>Questions or requests? Contact <a href="mailto:devs.rollout@gmail.com">devs.rollout@gmail.com</a>.</p>
+  </article>
+</main>
 
-    <footer>© <span id="y"></span> RollOut. All rights reserved.</footer>
+<footer class="site-footer">
+  <div class="wrap top">
+    <div class="about">
+      <a class="brand" href="index.html"><img src="logo.png" alt="" width="32" height="32">RollOut</a>
+      <p>RollOut connects people who need a tow with independent tow operators. It is a service of <strong>RollOut Assist Ltd</strong>.<br>Registered in Ghana · Company no. CS250741126<br>Tema Community 10, Near Kaysens Grande Hotel</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="support.html">Support &amp; contact</a>
+      <a href="drivers.html">For tow drivers</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="account-deletion.html">Delete your account</a>
+    </nav>
+    <div class="reach">
+      <a href="mailto:devs.rollout@gmail.com">devs.rollout@gmail.com</a>
+      <span>Support open 24/7</span>
+    </div>
   </div>
-  <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+  <div class="wrap bottom">© 2026 RollOut Assist Ltd</div>
+</footer>
 </body>
 </html>

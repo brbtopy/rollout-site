@@ -7,42 +7,40 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RollOut — Delete Your Account</title>
-<link rel="icon" type="image/png" href="./favicon.png">
-<style>
-  :root { --bg:#ffffff; --text:#14151a; --muted:#5b5c66; --accent:#FFDE15; --link:#14151a; --border:#e8eaee; --surface:#f7f8fa; }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg:#0a0a0b; --text:#f6f6f8; --muted:#9a9aa2; --accent:#FFDE15; --link:#FFDE15; --border:#282830; --surface:#161618; }
-  }
-  * { box-sizing: border-box; }
-  body { margin:0; background:var(--bg); color:var(--text);
-    font-family: system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; line-height:1.6; }
-  .wrap { max-width: 680px; margin: 0 auto; padding: 48px 22px 80px; }
-  .brand { display:flex; align-items:center; gap:10px; font-weight:700; letter-spacing:.02em; }
-  .mark { width:28px; height:28px; display:block; }
-  h1 { font-size: clamp(26px,5vw,36px); margin: 22px 0 10px; letter-spacing:-.02em; }
-  .lede { color:var(--muted); font-size:16px; margin:0 0 26px; }
-  h2 { font-size:19px; margin:28px 0 8px; }
-  ol { padding-left:20px; } li { margin:6px 0; }
-  .card { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:18px 20px; margin:18px 0; }
-  .muted { color:var(--muted); }
-  a { color:var(--link); text-decoration:underline; text-underline-offset:2px; }
-  footer { margin-top:40px; padding-top:18px; border-top:1px solid var(--border); color:var(--muted); font-size:13px; }
-</style>
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preload" href="fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
   <div class="wrap">
-    <div class="brand"><img class="mark" src="./logo.png" width="28" height="28" alt=""> RollOut</div>
+    <a class="brand" href="index.html"><img src="logo.png" alt="" width="36" height="36">RollOut</a>
+    <nav class="site-nav" aria-label="Main">
+      <span class="links">
+        <a href="index.html#how">How it works</a>
+        <a href="drivers.html">For tow drivers</a>
+        <a href="support.html">Support</a>
+      </span>
+      <a class="pill" href="index.html#get">Get the app</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="legal">
+  <article class="legal-doc">
     <h1>Delete your account &amp; data</h1>
     <p class="lede">You can delete your RollOut account and its data at any time. Here's how, and what happens next.</p>
 
     <h2>Delete it yourself, in the app</h2>
     <div class="card">
-      <ol>
-        <li>Open the RollOut app and sign in.</li>
-        <li>Go to <strong>Profile → Personal info</strong>.</li>
-        <li>Tap <strong>Delete account</strong> and confirm by typing <strong>DELETE</strong>.</li>
-      </ol>
-      <p class="muted">Your account is deactivated right away and you're signed out. It stays recoverable for 30 days — just sign back in during that time to restore it — and is then permanently deleted.</p>
+    <ol>
+    <li>Open the RollOut app and sign in.</li>
+    <li>Go to <strong>Profile → Personal info</strong>.</li>
+    <li>Tap <strong>Delete account</strong> and confirm by typing <strong>DELETE</strong>.</li>
+    </ol>
+    <p class="muted">Your account is deactivated right away and you're signed out. It stays recoverable for 30 days — just sign back in during that time to restore it — and is then permanently deleted.</p>
     </div>
 
     <h2>Or request deletion by email</h2>
@@ -51,9 +49,28 @@
     <h2>What gets deleted</h2>
     <p>Deleting your account removes your profile (name, email, phone), your saved places, and your trip history associated with your account. This happens 30 days after you ask — the account is recoverable until then — after which it is permanently erased.</p>
     <p>We keep a de-identified record of completed tows, containing nothing that identifies you, so the other party's own history stays accurate. Some records may be retained only where required by law (for example, to comply with legal or safety obligations), and are deleted once those obligations end.</p>
+  </article>
+</main>
 
-    <footer>© <span id="y"></span> RollOut. All rights reserved.</footer>
+<footer class="site-footer">
+  <div class="wrap top">
+    <div class="about">
+      <a class="brand" href="index.html"><img src="logo.png" alt="" width="32" height="32">RollOut</a>
+      <p>RollOut connects people who need a tow with independent tow operators. It is a service of <strong>RollOut Assist Ltd</strong>.<br>Registered in Ghana · Company no. CS250741126<br>Tema Community 10, Near Kaysens Grande Hotel</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="support.html">Support &amp; contact</a>
+      <a href="drivers.html">For tow drivers</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="account-deletion.html">Delete your account</a>
+    </nav>
+    <div class="reach">
+      <a href="mailto:devs.rollout@gmail.com">devs.rollout@gmail.com</a>
+      <span>Support open 24/7</span>
+    </div>
   </div>
-  <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+  <div class="wrap bottom">© 2026 RollOut Assist Ltd</div>
+</footer>
 </body>
 </html>
