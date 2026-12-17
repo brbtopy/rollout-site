@@ -1,0 +1,16 @@
+// Cloudflare Workers static assets -- serves this folder at rolloutassist.com.
+// Deploy: `npx wrangler deploy` (Cloudflare creates the DNS records + certificate
+// for the custom domains below). GitHub Pages keeps serving the same files from
+// main as before. Files that must NOT be published are listed in .assetsignore.
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "rollout-site",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "."
+  },
+  "routes": [
+    { "pattern": "rolloutassist.com", "custom_domain": true },
+    { "pattern": "www.rolloutassist.com", "custom_domain": true }
+  ]
+}
